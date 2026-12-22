@@ -1,5 +1,36 @@
 # Changelog
 
+## [0.3.0](https://github.com/OpenRailAssociation/purl-tools/compare/v0.2.10...v0.3.0) (2026-12-22)
+
+
+### 🚀 New Features
+
+* drop support for Python 3.10, add Python 3.15 ([#178](https://github.com/OpenRailAssociation/purl-tools/issues/178)) ([@mxmehl](https://github.com/mxmehl)) ([65dc784](https://github.com/OpenRailAssociation/purl-tools/commit/65dc784929a6ab47bcf0ecbb9c4adccfea7f6a74))
+
+
+### ⚙️ Chores
+
+* **deps:** lock file maintenance ([#175](https://github.com/OpenRailAssociation/purl-tools/issues/175)) ([@renovate](https://github.com/renovate)[bot]) ([29db16c](https://github.com/OpenRailAssociation/purl-tools/commit/29db16c666a5abeb81bc9a23062f75f392d88d16))
+* **deps:** lock file maintenance ([#177](https://github.com/OpenRailAssociation/purl-tools/issues/177)) ([@renovate](https://github.com/renovate)[bot]) ([3c1929c](https://github.com/OpenRailAssociation/purl-tools/commit/3c1929ceb66e03ca17a612430b46a85808c8d319))
+* **deps:** lock file maintenance ([#180](https://github.com/OpenRailAssociation/purl-tools/issues/180)) ([@renovate](https://github.com/renovate)[bot]) ([db1769d](https://github.com/OpenRailAssociation/purl-tools/commit/db1769d0a5001a93c0df0d6fb62b5c973cb6a156))
+* **deps:** lock file maintenance ([#184](https://github.com/OpenRailAssociation/purl-tools/issues/184)) ([@renovate](https://github.com/renovate)[bot]) ([be0e4b1](https://github.com/OpenRailAssociation/purl-tools/commit/be0e4b1dc528c77428016071749fecb5052b9578))
+* **deps:** lock file maintenance ([#187](https://github.com/OpenRailAssociation/purl-tools/issues/187)) ([@renovate](https://github.com/renovate)[bot]) ([a48d029](https://github.com/OpenRailAssociation/purl-tools/commit/a48d029233ad33d82d0ec3e279011b6de64a900e))
+* **deps:** lock file maintenance ([#190](https://github.com/OpenRailAssociation/purl-tools/issues/190)) ([@renovate](https://github.com/renovate)[bot]) ([12bfb4a](https://github.com/OpenRailAssociation/purl-tools/commit/12bfb4a68a3873f006af67029705b235761f66f6))
+* **deps:** lock file maintenance ([#193](https://github.com/OpenRailAssociation/purl-tools/issues/193)) ([@renovate](https://github.com/renovate)[bot]) ([69671ef](https://github.com/OpenRailAssociation/purl-tools/commit/69671efe88784645c955ab0ce275e95251cc9787))
+* **deps:** update actions/create-github-app-token action to v3.4.0 ([#179](https://github.com/OpenRailAssociation/purl-tools/issues/179)) ([@renovate](https://github.com/renovate)[bot]) ([8e64efb](https://github.com/OpenRailAssociation/purl-tools/commit/8e64efb901a7ee64cf62c60cf934540c02e1c173))
+* **deps:** update astral-sh/setup-uv action to v10.3.3 ([#173](https://github.com/OpenRailAssociation/purl-tools/issues/173)) ([@renovate](https://github.com/renovate)[bot]) ([f7738dc](https://github.com/OpenRailAssociation/purl-tools/commit/f7738dcf0372b2302054773728a1a9f82e873265))
+* **deps:** update astral-sh/setup-uv action to v10.4.0 ([#181](https://github.com/OpenRailAssociation/purl-tools/issues/181)) ([@renovate](https://github.com/renovate)[bot]) ([90b518a](https://github.com/OpenRailAssociation/purl-tools/commit/90b518a24b8cdd27eaba18f351179ac2575e577c))
+* **deps:** update astral-sh/setup-uv action to v10.4.1 ([#185](https://github.com/OpenRailAssociation/purl-tools/issues/185)) ([@renovate](https://github.com/renovate)[bot]) ([877ad5d](https://github.com/OpenRailAssociation/purl-tools/commit/877ad5d1598c9411146d1bc394e9100b722acf8c))
+* **deps:** update astral-sh/setup-uv action to v10.4.2 ([#186](https://github.com/OpenRailAssociation/purl-tools/issues/186)) ([@renovate](https://github.com/renovate)[bot]) ([bd41239](https://github.com/OpenRailAssociation/purl-tools/commit/bd412395b59b1c7aaab73c86904cd8f9fe2109a4))
+* **deps:** update dependency uv_build to &gt;=0.14.0,&lt;0.15.0 ([#192](https://github.com/OpenRailAssociation/purl-tools/issues/192)) ([@renovate](https://github.com/renovate)[bot]) ([4d080aa](https://github.com/OpenRailAssociation/purl-tools/commit/4d080aaee73ce603c4eb2aa444ecb38bb355e451))
+* **deps:** update github actions group ([#194](https://github.com/OpenRailAssociation/purl-tools/issues/194)) ([@renovate](https://github.com/renovate)[bot]) ([9aa5919](https://github.com/OpenRailAssociation/purl-tools/commit/9aa5919249ed91076ff9e3ae4af8aceb16dc292b))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#188](https://github.com/OpenRailAssociation/purl-tools/issues/188)) ([@renovate](https://github.com/renovate)[bot]) ([42e8ed3](https://github.com/OpenRailAssociation/purl-tools/commit/42e8ed3e139f2655d3d606f76a6229607770ae7c))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#189](https://github.com/OpenRailAssociation/purl-tools/issues/189)) ([@renovate](https://github.com/renovate)[bot]) ([af178f1](https://github.com/OpenRailAssociation/purl-tools/commit/af178f15ae1fc2acafaedf427dd154252bb0644a))
+* **deps:** update googleapis/release-please-action action to v5.0.3 ([#191](https://github.com/OpenRailAssociation/purl-tools/issues/191)) ([@renovate](https://github.com/renovate)[bot]) ([aac2753](https://github.com/OpenRailAssociation/purl-tools/commit/aac2753bd830cbe237f17d2bd0943f1941493ae7))
+* **deps:** update zizmorcore/zizmor-action action to v0.8.1 ([#176](https://github.com/OpenRailAssociation/purl-tools/issues/176)) ([@renovate](https://github.com/renovate)[bot]) ([ee7e72b](https://github.com/OpenRailAssociation/purl-tools/commit/ee7e72b6cd48f7164a6cd35b0c6237295163d479))
+* **deps:** update zizmorcore/zizmor-action action to v0.9.1 ([#182](https://github.com/OpenRailAssociation/purl-tools/issues/182)) ([@renovate](https://github.com/renovate)[bot]) ([5f0f635](https://github.com/OpenRailAssociation/purl-tools/commit/5f0f635ed1fd31a8cf38c98d556f29aef8c1d748))
+* **deps:** update zizmorcore/zizmor-action action to v0.9.2 ([#183](https://github.com/OpenRailAssociation/purl-tools/issues/183)) ([@renovate](https://github.com/renovate)[bot]) ([8129316](https://github.com/OpenRailAssociation/purl-tools/commit/812931681db3a480db97f35ded239d84ec5e6c63))
+
 ## [0.2.10](https://github.com/OpenRailAssociation/purl-tools/compare/v0.2.9...v0.2.10) (2026-10-26)
 
 
