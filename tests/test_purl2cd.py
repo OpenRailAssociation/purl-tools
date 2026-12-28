@@ -130,3 +130,46 @@ def test_purl2cd_npm_group_url_encoded() -> None:
     expected_coordinates = "npm/npmjs/@vitest/utils/3.0.5"
 
     assert purl2clearlydefined(purl) == expected_coordinates
+
+
+@pytest.mark.parametrize(
+    ("purl", "expected"),
+    [
+        ("pkg:golang/github.com/acme/lib@1.2.3", "go/golang/github.com%2facme/lib/v1.2.3"),
+        ("pkg:maven/org.example/lib@1.2", "maven/mavencentral/org.example/lib/1.2"),
+        ("pkg:maven/androidx.core/core@1.2", "maven/mavengoogle/androidx.core/core/1.2"),
+        ("pkg:maven/org.example/GradlePlugin@1", "maven/gradleplugin/org.example/GradlePlugin/1"),
+        ("pkg:nuget/Example@1.0", "nuget/nuget/-/Example/1.0"),
+        ("pkg:deb/debian/foo@1.0", "deb/debian/-/foo/1.0"),
+        (
+            "pkg:conda/foo@1?channel=conda-forge&subdir=noarch",
+            "conda/conda-forge/noarch/foo/1",
+        ),
+        ("pkg:conda/foo@1?channel=anaconda-r&subdir=noarch", "conda/anaconda-r/noarch/foo/1"),
+    ],
+)
+def test_additional_coordinates(purl: str, expected: str) -> None:
+    """Cover additional package types, providers and optional qualifiers."""
+    assert purl2clearlydefined(purl) == expected
+
+
+@pytest.mark.parametrize("host", ["gitlab", "bitbucket"])
+def test_git_host_commit(host: str) -> None:
+    """Keep the Git provider and revision without resolving a tag."""
+    revision = "a" * 40
+    assert (
+        purl2clearlydefined(f"pkg:{host}/acme/lib@{revision}") == f"git/{host}/acme/lib/{revision}"
+    )
+
+
+@pytest.mark.parametrize(
+    ("purl", "message"),
+    [
+        ("invalid", "Failed to parse purl"),
+        ("pkg:generic/example@1", "Unsupported package type: generic"),
+    ],
+)
+def test_invalid_input(purl: str, message: str) -> None:
+    """Report invalid syntax separately from unsupported package types."""
+    with pytest.raises(ValueError, match=message):
+        purl2clearlydefined(purl)
